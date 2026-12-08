@@ -1,6 +1,13 @@
 /* Read-more bullets for each job: wording copied from the CV. Keys match data-job in index.html. */
 
 export const jobDetails = {
+    soqqle: [
+    'Main focus includes <strong>AI-assisted creation of game-based learning content</strong>, building interactive worlds that learners can walk through and play while they learn.',
+    'Built a <strong>GitHub Copilot agent skill</strong> from the team\'s existing agent tooling, turning a one-line request such as "write me a scene about [topic]" into a full learning scene and its simulation. Adopted by the full <strong>8-person team</strong>, <strong>cutting scene approval time by 75%</strong> (4 days to 1 day).',
+    'Designed <strong>human-in-the-loop checkpoints</strong> into the skill: it asks for key details before writing, and generates the simulation only after the content is approved.',
+    'Developed <strong>1 interactive 3D learning world</strong> in Three.js and JavaScript (4 rooms, 5 characters) and <strong>4 click-through 2D simulations</strong>, working with AI agents through MCP and in-house agent skills.',
+    'Managed and shipped content through <strong>Git</strong>.',
+  ],
   polyu: [
     'Worked with Assistant Professor, Dr. Jeffry Oktavianus across <strong>5+ research projects</strong>.',
     'Main focus includes collection of research datapoints, <strong>dataset creation</strong> and archival via Excel, and <strong>data processing via Python</strong>. Additionally responsible for administrative operations, and ad-hoc exploratory research on AI.',
